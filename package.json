@@ -1,0 +1,15 @@
+{
+  "name": "monitor-de-precos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Monitor de preços com alertas pelo Telegram e PWA",
+  "scripts": {"start": "node server.js"},
+  "dependencies": {
+    "axios": "^1.7.9",
+    "cheerio": "^1.0.0",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "node-cron": "^3.0.3",
+    "better-sqlite3": "^11.7.0"
+  }
+}

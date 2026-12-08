@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: monitor-de-precos
+    runtime: docker
+    plan: starter
+    healthCheckPath: /
+    disk:
+      name: monitor-data
+      mountPath: /app/data
+      sizeGB: 1
+    envVars:
+      - key: APP_PASSWORD
+        generateValue: true
+      - key: JWT_SECRET
+        generateValue: true
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: CHECK_INTERVAL_MINUTES
+        value: "30"
