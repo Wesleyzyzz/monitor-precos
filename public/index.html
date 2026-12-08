@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101827"><meta name="description" content="Acompanhe preços e receba alertas no Telegram">
+<link rel="manifest" href="/manifest.json"><link rel="icon" href="/icon.svg">
+<title>Meu Monitor de Preços</title><link rel="stylesheet" href="/style.css">
+</head><body>
+<div id="login" class="login-wrap"><form id="loginForm" class="panel login"><div class="brand-mark">↓</div><h1>Monitor de Preços</h1><p>Entre para acompanhar seus produtos.</p><input id="password" type="password" placeholder="Senha de acesso" required><button class="primary">Entrar</button><div id="loginError" class="error"></div></form></div>
+<div id="app" class="hidden">
+<header><div><div class="eyebrow">SEU ASSISTENTE DE COMPRAS</div><h1>Monitor de Preços</h1></div><button id="logout" class="ghost">Sair</button></header>
+<main>
+<section class="hero panel"><div><span class="pill">MONITORAMENTO AUTOMÁTICO</span><h2>Compre na hora certa.</h2><p>Adicione um link e acompanhe as mudanças de preço.</p></div><div class="hero-icon">↘</div></section>
+<section class="panel add-panel"><h2>＋ Adicionar produto</h2><form id="addForm"><label>Link do produto</label><input id="url" type="url" placeholder="https://loja.com/produto..." required><div class="two"><div><label>Preço desejado (opcional)</label><input id="target" inputmode="decimal" placeholder="Ex.: 1500,00"></div><button class="primary add-button">Monitorar produto</button></div><p class="hint">O sistema tentará buscar nome, imagem e preço automaticamente.</p></form></section>
+<section class="stats"><div class="stat panel"><span>Produtos</span><strong id="count">0</strong></div><div class="stat panel"><span>Telegram</span><strong id="telegramState">...</strong></div></section>
+<section class="panel telegram-panel"><div><h2>🔔 Alertas no Telegram</h2><p id="telegramText">Conecte seu Telegram para receber notificações.</p></div><button id="connectTelegram" class="secondary">Conectar</button></section>
+<section class="list-head"><div><h2>Seus produtos</h2><span id="subtitle">Acompanhamento de preços</span></div><button id="checkNow" class="ghost">↻ Verificar agora</button></section>
+<div id="products" class="products"></div>
+<div id="toast" role="status"></div>
+</main><footer>Os preços podem variar conforme estoque, frete, região e forma de pagamento.</footer>
+</div><script src="/app.js"></script></body></html>
